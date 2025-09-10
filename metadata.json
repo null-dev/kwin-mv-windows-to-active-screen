@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Name": "KWin shortcut - Move all windows to active screen",
+        "Description": "KWin shortcut (defaults to Ctrl+Alt+Meta+Down) to move all windows to the screen containing the cursor",
+        "Icon": "preferences-system-windows",
+        "Authors": [
+            {
+                "Email": "kde@andybao.me",
+                "Name": "Andy Bao"
+            }
+        ],
+        "Id": "kwin-mv-windows-to-active-screen",
+        "Version": "1.0",
+        "License": "GPLv3",
+        "Website": "https://github.com/null-dev/kwin-mv-windows-to-active-screen"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}
